@@ -51,7 +51,7 @@ NOTE: Preparing RunQueue
 
 Add to local.conf:
 
-IMAGE_INSTALL_append = "packagegroup-redhawk-gpp packagegroup-redhawk-domain packagegroup-redhawk-apps redhawk-core-python redhawk-bulkio-python"
+IMAGE_INSTALL_append = "packagegroup-redhawk-gpp packagegroup-redhawk-domain redhawk-core-python redhawk-bulkio-python"
 
 
 
